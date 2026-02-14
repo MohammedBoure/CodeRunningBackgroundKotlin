@@ -1,0 +1,10 @@
+feat: init background recorder with playback list and live timer
+
+- Implemented Foreground Service for background audio recording.
+- Added runtime permission handling (Mic, Notifications, Foreground Service).
+- Designed XML UI with RecyclerView and CardView for recordings history.
+- Integrated MediaPlayer for playback functionality.
+- Implemented live recording timer using Coroutines and BroadcastReceiver.
+- Added timestamp-based file naming and storage path display.
+- Fixed theme compatibility issues (migrated to AppCompat).
+- Resolved CardView inflation crashes by updating dependencies.
